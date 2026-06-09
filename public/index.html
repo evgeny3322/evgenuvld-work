@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Евгений Владимиров — сайты и приложения под ключ</title>
+  <meta name="description" content="Евгений Владимиров — создаю сайты, интернет-магазины и мобильные приложения, которые приносят заявки и продажи. От идеи до запуска." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Евгений Владимиров — сайты и приложения под ключ" />
+  <meta property="og:description" content="Создаю сайты, интернет-магазины и мобильные приложения, которые приносят заявки и продажи. От идеи до запуска." />
+  <meta property="og:image" content="assets/img/example.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23161410'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='17' fill='%23f1efe9' text-anchor='middle'%3E%D0%95%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Hanken+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <a href="#top" class="nav__brand">ЕВ<span>.</span></a>
+    <div class="nav__links">
+      <a href="#about" data-i18n="nav.about">Обо мне</a>
+      <a href="#services" data-i18n="nav.services">Чем помогу</a>
+      <a href="#projects" data-i18n="nav.projects">Работы</a>
+      <a href="#process" data-i18n="nav.process">Как работаю</a>
+      <a href="#contact" class="nav__cta" data-i18n="nav.cta">Обсудить проект</a>
+      <button class="lang-toggle" id="langToggle" type="button" aria-label="Сменить язык">
+        <span data-lang="ru">RU</span><span class="lang-toggle__sep">/</span><span data-lang="en">EN</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero" id="top">
+    <div class="hero__inner">
+      <div class="hero__text">
+        <p class="hero__eyebrow reveal-load" style="--d:0" data-i18n="hero.eyebrow">
+          <span class="dot"></span> Сайты и приложения под ключ · Москва
+        </p>
+        <h1 class="hero__name" data-i18n="hero.name">
+          <span class="reveal-load" style="--d:1">Евгений</span>
+          <span class="reveal-load hero__name--em" style="--d:2">Владимиров</span>
+        </h1>
+        <p class="hero__lede reveal-load" style="--d:3" data-i18n="hero.lede">
+          Создаю сайты, интернет-магазины и мобильные приложения, которыми приятно
+          пользоваться — и которые приносят вам заявки и продажи. Беру проект под ключ:
+          от первой идеи до запуска.
+        </p>
+        <div class="hero__actions reveal-load" style="--d:4">
+          <a href="#contact" class="btn btn--primary" data-i18n="hero.cta1">Обсудить проект</a>
+          <a href="#projects" class="btn btn--ghost" data-i18n="hero.cta2">Посмотреть работы</a>
+        </div>
+      </div>
+
+      <div class="hero__media reveal-load" style="--d:3">
+        <div class="hero__frame">
+          <img class="hero__photo" src="assets/img/example.png" alt="Евгений Владимиров, фронтенд-разработчик" />
+        </div>
+        <div class="badge" aria-hidden="true">
+          <svg class="badge__svg" viewBox="0 0 120 120">
+            <defs>
+              <path id="badgePath" d="M60,60 m-42,0 a42,42 0 1,1 84,0 a42,42 0 1,1 -84,0" />
+            </defs>
+            <text><textPath href="#badgePath" startOffset="0" data-i18n="badge">ОТКРЫТ К НОВЫМ ПРОЕКТАМ • 2026 • </textPath></text>
+          </svg>
+          <span class="badge__arrow">↗</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="metrics reveal-load" style="--d:5">
+      <div class="metric">
+        <span class="metric__num" data-count="5" data-suffix="+">0</span>
+        <span class="metric__label" data-i18n="metric.years">лет в разработке</span>
+      </div>
+      <div class="metric">
+        <span class="metric__num" data-count="30" data-suffix="+">0</span>
+        <span class="metric__label" data-i18n="metric.projects">проектов запущено</span>
+      </div>
+      <div class="metric">
+        <span class="metric__num" data-count="2" data-suffix="×">0</span>
+        <span class="metric__label" data-i18n="metric.speed">быстрее загрузка</span>
+      </div>
+      <div class="metric">
+        <span class="metric__num" data-count="100" data-suffix="%">0</span>
+        <span class="metric__label" data-i18n="metric.deadline">проектов в срок</span>
+      </div>
+    </div>
+
+    <div class="hero__scroll" aria-hidden="true" data-i18n="hero.scroll">листайте ↓</div>
+  </header>
+
+  <!-- MARQUEE -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track" id="marqueeTrack"></div>
+  </div>
+
+  <main>
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="section__head reveal">
+        <span class="section__idx">01</span>
+        <h2 class="section__title" data-i18n="about.title">Обо мне</h2>
+      </div>
+      <div class="about reveal">
+        <p class="about__lead" data-i18n="about.lead">
+          Меня зовут Евгений. Уже больше пяти лет я превращаю идеи в готовые сайты
+          и приложения. Делаю так, чтобы было красиво и понятно вашим клиентам —
+          а вам приносило заявки, заказы и прибыль.
+        </p>
+        <div class="about__cols">
+          <div class="about__col">
+            <h3 data-i18n="about.c1t">Быстро</h3>
+            <p data-i18n="about.c1d">Сайты и приложения открываются мгновенно. Посетители не уходят, не дождавшись загрузки.</p>
+          </div>
+          <div class="about__col">
+            <h3 data-i18n="about.c2t">Понятно</h3>
+            <p data-i18n="about.c2d">Простой и удобный интерфейс. Клиент находит нужное за секунды и легко оформляет заказ.</p>
+          </div>
+          <div class="about__col">
+            <h3 data-i18n="about.c3t">Надёжно</h3>
+            <p data-i18n="about.c3d">Всё работает стабильно, без сбоев и зависаний — даже когда посетителей очень много.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section" id="services">
+      <div class="section__head reveal">
+        <span class="section__idx">02</span>
+        <h2 class="section__title" data-i18n="services.title">Чем помогу</h2>
+      </div>
+      <div class="services">
+        <article class="service reveal">
+          <span class="service__no">01</span>
+          <h3 class="service__title" data-i18n="s1t">Сайты под ключ</h3>
+          <p class="service__desc" data-i18n="s1d">Лендинги, корпоративные сайты, портфолио. От дизайна до публикации — вам остаётся только принять готовый результат.</p>
+        </article>
+        <article class="service reveal">
+          <span class="service__no">02</span>
+          <h3 class="service__title" data-i18n="s2t">Интернет-магазины</h3>
+          <p class="service__desc" data-i18n="s2d">Удобный каталог, корзина и онлайн-оплата. Чтобы покупать было легко, а вам — продавать больше.</p>
+        </article>
+        <article class="service reveal">
+          <span class="service__no">03</span>
+          <h3 class="service__title" data-i18n="s3t">Мобильные приложения</h3>
+          <p class="service__desc" data-i18n="s3d">Приложения для iPhone и Android. Делаю один раз — работает одинаково хорошо на всех устройствах.</p>
+        </article>
+        <article class="service reveal">
+          <span class="service__no">04</span>
+          <h3 class="service__title" data-i18n="s4t">Личные кабинеты и сервисы</h3>
+          <p class="service__desc" data-i18n="s4d">Панели управления и онлайн-сервисы для вашего бизнеса. Всё под контролем в одном окне.</p>
+        </article>
+        <article class="service reveal">
+          <span class="service__no">05</span>
+          <h3 class="service__title" data-i18n="s5t">Ускорение сайта</h3>
+          <p class="service__desc" data-i18n="s5d">Сайт долго грузится и клиенты уходят? Сделаю загрузку в разы быстрее — и вы перестанете терять заказы.</p>
+        </article>
+        <article class="service reveal">
+          <span class="service__no">06</span>
+          <h3 class="service__title" data-i18n="s6t">Поддержка и доработки</h3>
+          <p class="service__desc" data-i18n="s6d">Остаюсь на связи после запуска: правки, обновления и новые функции, когда они вам понадобятся.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <div class="section__head section__head--split reveal">
+        <div class="section__headline">
+          <span class="section__idx">03</span>
+          <h2 class="section__title" data-i18n="projects.title">Мои работы</h2>
+        </div>
+        <p class="section__count" data-i18n="projects.count">15 проектов · 2020–2026</p>
+      </div>
+      <p class="projects__hint reveal" data-i18n="projects.hint">Нажмите на проект, чтобы открыть подробности кейса.</p>
+      <div class="projects" id="projectsGrid"></div>
+    </section>
+
+    <!-- TRUST -->
+    <section class="section" id="trust">
+      <div class="section__head reveal">
+        <span class="section__idx">04</span>
+        <h2 class="section__title" data-i18n="trust.title">Мне доверяли</h2>
+      </div>
+      <div class="trust reveal">
+        <div class="trust__item">
+          <span class="trust__name">Trusty.One</span>
+          <span class="trust__role" data-i18n="t1role">Руководил командой разработчиков · с 2023 года</span>
+        </div>
+        <div class="trust__item">
+          <span class="trust__name">ФИНАМ</span>
+          <span class="trust__role" data-i18n="t2role">Сервисы для инвесторов · крупная финансовая компания</span>
+        </div>
+        <div class="trust__item">
+          <span class="trust__name">TheProfitmaker</span>
+          <span class="trust__role" data-i18n="t3role">Сервис финансовой аналитики</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="section" id="process">
+      <div class="section__head reveal">
+        <span class="section__idx">05</span>
+        <h2 class="section__title" data-i18n="process.title">Как проходит работа</h2>
+      </div>
+      <div class="process">
+        <article class="step reveal">
+          <span class="step__no">1</span>
+          <h3 class="step__title" data-i18n="pr1t">Обсуждаем</h3>
+          <p class="step__desc" data-i18n="pr1d">Вы рассказываете о задаче и целях. Я задаю вопросы и предлагаю понятное решение — без сложных терминов.</p>
+        </article>
+        <article class="step reveal">
+          <span class="step__no">2</span>
+          <h3 class="step__title" data-i18n="pr2t">Показываю дизайн</h3>
+          <p class="step__desc" data-i18n="pr2d">Вы видите, как будет выглядеть результат, ещё до начала работы. Вносим правки, пока всё не понравится.</p>
+        </article>
+        <article class="step reveal">
+          <span class="step__no">3</span>
+          <h3 class="step__title" data-i18n="pr3t">Делаю</h3>
+          <p class="step__desc" data-i18n="pr3d">Работаю поэтапно и держу вас в курсе. Вы видите прогресс на каждом шаге, без сюрпризов.</p>
+        </article>
+        <article class="step reveal">
+          <span class="step__no">4</span>
+          <h3 class="step__title" data-i18n="pr4t">Запуск и поддержка</h3>
+          <p class="step__desc" data-i18n="pr4d">Публикуем проект и остаёмся на связи. Помогаю с обновлениями и отвечаю на вопросы.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- CONTACT / FOOTER -->
+  <footer class="contact" id="contact">
+    <div class="contact__inner reveal">
+      <p class="contact__eyebrow" data-i18n="contact.eyebrow">Расскажите о вашем проекте</p>
+      <h2 class="contact__title" data-i18n="contact.title">Давайте сделаем<br />что-то <em>крутое</em>.</h2>
+      <p class="contact__sub" data-i18n="contact.sub">Отвечаю в течение дня. Первая консультация — бесплатно.</p>
+      <div class="contact__links">
+        <a href="https://t.me/evgenu_work" target="_blank" rel="noopener" class="contact__link">
+          <span class="contact__k" data-i18n="l1k">Telegram — быстрее всего</span>
+          <span class="contact__v">@evgenu_work</span>
+        </a>
+        <a href="mailto:evgenu_work@outlook.com" class="contact__link">
+          <span class="contact__k" data-i18n="l2k">Почта</span>
+          <span class="contact__v">evgenu_work@outlook.com</span>
+        </a>
+        <a href="tel:+79913489107" class="contact__link">
+          <span class="contact__k" data-i18n="l3k">Телефон</span>
+          <span class="contact__v">+7 991 348-91-07</span>
+        </a>
+        <div class="contact__link contact__link--static">
+          <span class="contact__k" data-i18n="l4k">Где я</span>
+          <span class="contact__v" data-i18n="l4v">Москва · работаю удалённо</span>
+        </div>
+      </div>
+    </div>
+    <div class="contact__base">
+      <span data-i18n="base1">© 2026 Евгений Владимиров</span>
+      <span data-i18n="base2">Сайты · приложения · интернет-магазины</span>
+    </div>
+  </footer>
+
+  <!-- PROJECT MODAL -->
+  <div class="modal" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal__overlay" data-close></div>
+    <div class="modal__panel" role="document">
+      <button class="modal__close" id="modalClose" type="button" aria-label="Закрыть">✕</button>
+      <div class="modal__visual" id="modalVisual" aria-hidden="true"></div>
+      <div class="modal__content">
+        <div class="modal__meta">
+          <span id="modalTag" class="modal__tag"></span>
+          <span id="modalYear" class="modal__year"></span>
+        </div>
+        <h3 class="modal__title" id="modalTitle"></h3>
+        <p class="modal__role" id="modalRole"></p>
+        <div class="modal__block">
+          <span class="modal__label" data-i18n="modal.problem">Задача</span>
+          <p id="modalProblem"></p>
+        </div>
+        <div class="modal__block">
+          <span class="modal__label" data-i18n="modal.solution">Что сделал</span>
+          <p id="modalSolution"></p>
+        </div>
+        <div class="modal__block">
+          <span class="modal__label" data-i18n="modal.result">Результат</span>
+          <p class="modal__result" id="modalResult"></p>
+        </div>
+        <div class="modal__block">
+          <span class="modal__label" data-i18n="modal.stack">Стек</span>
+          <ul class="modal__stack" id="modalStack"></ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>

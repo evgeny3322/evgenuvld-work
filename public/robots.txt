@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# После привязки домена укажите реальный адрес или удалите строку ниже:
+# Sitemap: https://example.com/sitemap.xml
